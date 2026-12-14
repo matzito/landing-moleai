@@ -1,32 +1,20 @@
 import type { Metadata } from 'next'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
-import ProcessFlow from '@/components/ProcessFlow'
-import ArchitectureSection from '@/components/ArchitectureSection'
-import TheDifference from '@/components/TheDifference'
-import ComparisonSection from '@/components/ComparisonSection'
-import TechMarquee from '@/components/TechMarquee'
+import LogoWall from '@/components/LogoWall'
+import ProblemSection from '@/components/ProblemSection'
+import ValueProposition from '@/components/ValueProposition'
+import FeaturedProjects from '@/components/FeaturedProjects'
+import WorkingTogether from '@/components/WorkingTogether'
 import CTA from '@/components/CTA'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Mole AI — Impulsando la Próxima Generación de Empresas con IA',
-  description:
-    'Diseñamos y desplegamos soluciones punta a punta: desde aplicaciones móviles robustas e integraciones críticas de sistemas, hasta arquitecturas de agentes autónomos que transforman procesos en flujos de ejecución deterministas.',
-  keywords: [
-    'ingeniería de software',
-    'inteligencia artificial',
-    'agentes autónomos',
-    'orquestación de agentes',
-    'integración de sistemas',
-    'LangChain',
-    'automatización de procesos',
-  ],
+  title: 'Mole Engineering — Ingeniería humana. Impacto real.',
+  description: 'Construimos software para grandes ideas: aplicaciones, sistemas conectados e inteligencia artificial con propósito. Conoce nuestros proyectos en movilidad y transformación digital.',
   openGraph: {
-    title:
-      'Mole AI — Ingeniería de Software e Integración de Inteligencia Artificial para la Próxima Generación de Empresas',
-    description:
-      'Llevamos su negocio al siguiente nivel con agentes autónomos inteligentes. Desarrollamos la infraestructura necesaria para que su empresa opere con eficiencia máxima y autonomía.',
+    title: 'Mole Engineering — Grandes ideas. Impacto real.',
+    description: 'Personas, visión e ingeniería para construir soluciones que funcionan en el mundo real. Desde Monterrey, México.',
     locale: 'es_MX',
     type: 'website',
   },
@@ -34,16 +22,16 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <div className="min-h-screen bg-[#F0F2F3]">
+    <div className="mole-site min-h-screen bg-background">
+      <a href="#contenido" className="sr-only fixed left-4 top-4 z-[60] rounded bg-white p-3 focus:not-sr-only">Ir al contenido</a>
       <Navbar />
-      <main>
+      <main id="contenido">
         <Hero />
-        <TechMarquee />
-        <ProcessFlow />
-        <ArchitectureSection />
-        {/* <AgentGraph /> */}
-        <TheDifference />
-        <ComparisonSection />
+        <LogoWall />
+        <ProblemSection />
+        <ValueProposition />
+        <FeaturedProjects />
+        <WorkingTogether />
         <CTA />
       </main>
       <Footer />

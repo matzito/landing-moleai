@@ -1,39 +1,17 @@
 import LogoMark from './LogoMark'
 
-type NavLink = {
-  label: string
-  href: string
-}
-
-const LINKS: NavLink[] = [
-  { label: 'Proceso',      href: '#process'      },
-  { label: 'Arquitectura', href: '#architecture' },
-  { label: 'Diferencial',  href: '#diferencial'  },
-  { label: 'Comparativa',  href: '#comparison'   },
-  { label: 'Contacto',     href: '#contact'      },
-]
-
 export default function Footer() {
   return (
-    <footer className="border-t border-zinc-200 bg-white py-10 px-6">
-      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-
-        <a href="#" className="flex items-center gap-2.5">
-          <LogoMark size={28} />
-          <span className="text-sm font-semibold text-zinc-500">
-            Mole<span className="text-teal-brand">Engineering</span>
-          </span>
-        </a>
-
-        <nav className="flex flex-wrap justify-center gap-5">
-          {LINKS.map(({ label, href }) => (
-            <a key={label} href={href} className="text-[12px] text-zinc-400 hover:text-zinc-700 transition-colors">
-              {label}
-            </a>
-          ))}
+    <footer className="border-t border-zinc-300 px-6 py-10">
+      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 sm:flex-row sm:items-center">
+        <a href="/" className="flex items-center gap-3 text-sm font-semibold text-zinc-800"><LogoMark size={26} />Mole Engineering</a>
+        <nav aria-label="Navegación al pie" className="flex flex-wrap gap-5 text-xs text-zinc-600">
+          <a href="/#proyectos" className="hover:underline">Proyectos</a>
+          <a href="/#soluciones" className="hover:underline">Soluciones</a>
+          <a href="/#proceso" className="hover:underline">Cómo trabajamos</a>
+          <a href="/#contact" className="hover:underline">Contacto</a>
         </nav>
-
-        <p className="text-[11px] font-mono text-zinc-300">© 2025 Mole Engineering</p>
+        <p className="text-xs text-zinc-500">© {new Date().getFullYear()} Mole Engineering</p>
       </div>
     </footer>
   )
