@@ -54,10 +54,10 @@ const PROOF_POINTS: ProofPoint[] = [
 ]
 
 const SERVICES: string[] = [
-  'Orquestación de Agentes IA',
-  'Integración de Sistemas (ERP/CRM)',
-  'Automatización de Procesos',
-  'Arquitectura Cloud',
+  'Software a la medida y aplicaciones',
+  'Modernización e integración de sistemas',
+  'Inteligencia artificial con propósito',
+  'Movilidad y soluciones digitales',
   'Otro',
 ]
 
@@ -267,19 +267,19 @@ export default function CTA() {
                 >
                   <span className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold tracking-widest uppercase text-zinc-400">
                     <span className="dot-teal"/>
-                    Start Engagement
+                    Hagamos que suceda
                   </span>
 
                   <div className="max-w-2xl">
                     <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-[-0.02em] text-zinc-900 leading-tight">
-                      ¿Tu empresa está lista para{' '}
-                      <span className="text-gradient-teal">la autonomía operativa impulsada por IA</span>?
+                      Cuéntanos qué quieres cambiar.{' '}
+                      <span className="text-teal-brand">Construyamos lo que sigue.</span>
                     </h2>
                   </div>
 
                   <p className="text-[14px] text-zinc-500 max-w-xl leading-relaxed -mt-4">
-                    En una sesión técnica de 60 minutos evaluamos tu tecnología, detectamos dónde la IA genera más valor
-                    y te entregamos una ruta de ejecución para escalar tu negocio.
+                    La primera conversación es para entender tu operación, lo que hoy te frena y el resultado que buscas.
+                    A partir de ahí, trazamos juntos un camino para construir.
                   </p>
 
                   <div className="grid sm:grid-cols-3 gap-4 w-full">

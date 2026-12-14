@@ -1,0 +1,51 @@
+.human-animation .human-mind {
+  transform-box: view-box;
+  transform-origin: 365px 150px;
+  animation: human-mind-zoom 3s ease-in-out both;
+}
+
+.human-animation .human-gear {
+  animation: human-gear-turn 6s linear infinite;
+}
+
+.human-animation .human-idea {
+  animation: human-idea-rise 3s ease-in-out both;
+}
+
+.human-animation .human-process {
+  animation: human-process-reveal 3s ease-out both;
+}
+
+.human-animation[data-paused='true'] * {
+  animation-play-state: paused !important;
+}
+
+@keyframes human-mind-zoom {
+  0%, 15% { transform: scale(1); }
+  75%, 100% { transform: scale(1.9); }
+}
+
+@keyframes human-gear-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes human-idea-rise {
+  0% { opacity: 0; transform: translateY(10px); }
+  30%, 100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes human-process-reveal {
+  0%, 20% { opacity: 0; }
+  65%, 100% { opacity: 1; }
+}
+
+.mole-site section[id] { scroll-margin-top: 6rem; }
+.mole-site :focus-visible { outline: 3px solid #0d9488; outline-offset: 5px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .human-animation *, .mole-site * {
+    animation: none !important;
+    transition: none !important;
+  }
+  html:has(.mole-site) { scroll-behavior: auto; }
+}
